@@ -157,3 +157,7 @@ Windows, shortcuts, login startup, and Porthole's own files are all restored and
 The code and companion artwork are [MIT](LICENSE)—free to use and modify as long as you keep the attribution. Fonts remain under their respective OFL licenses, and provider marks belong to their respective owners; see [Third-Party Notices](THIRD_PARTY_NOTICES.md).
 
 Inspired in concept by [Obsidian Prism](https://github.com/RMvdesi/obsidian-prism), with none of its code or assets.
+
+## Who made this
+
+[Tisu769871669](https://github.com/Tisu769871669) set the direction and decided what was ready to ship. Claude wrote most of the code and drew the animals; GPT and Gemini did the final work before release.

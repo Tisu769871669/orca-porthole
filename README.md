@@ -157,3 +157,7 @@ node cli.mjs uninstall
 代码和小动物的图都是 [MIT](LICENSE)：随便用、随便改，留着署名就行。字体按各自的 OFL，厂商标识归各自的公司，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 功能思路参考过 [Obsidian Prism](https://github.com/RMvdesi/obsidian-prism)，不含它的代码和素材。
+
+## 谁做的
+
+[Tisu769871669](https://github.com/Tisu769871669) 定方向和验收，代码大多是 Claude 写的，小动物也是它画的，公开前的收尾由 GPT 和 Gemini 完成。
