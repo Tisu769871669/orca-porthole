@@ -1,0 +1,2 @@
+// 一笔圈起来，首尾不接。当遮罩用，颜色由 background 给：选中的设置、键盘停着的模型都这么圈。
+export const RING = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M22 5C6 9 .5 17 2.500 24 5 33 26 38.500 52 38c28-.5 46-7 46-18.500C98 8 74 2 46 2 34 2 24 3.500 15 7.500' fill='none' stroke='%23000' stroke-width='1.250' vector-effect='non-scaling-stroke' stroke-linecap='round'/%3E%3C/svg%3E\")";

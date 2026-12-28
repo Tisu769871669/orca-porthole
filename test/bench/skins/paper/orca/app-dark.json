@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#241c12",
+    "--foreground": "#f4ead8",
+    "--worktree-sidebar": "#2e2417",
+    "--text-link": "#e9c46a"
+  }
+}

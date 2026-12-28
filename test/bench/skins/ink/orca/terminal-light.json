@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "mode": "light",
+  "terminal": {
+    "background": "#eef3f8",
+    "foreground": "#16202b",
+    "red": "#d05050",
+    "blue": "#1d4e79"
+  }
+}
